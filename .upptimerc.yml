@@ -1,5 +1,5 @@
 # Upptime config for github.com/Waldo0926/uptime (made from the upptime/upptime template).
-# Checks every 5 minutes from GitHub Actions; a site that fails opens an issue and closes it when it is back.
+# Checks periodically from GitHub Actions; a site that fails opens an issue and closes it when it is back.
 owner: Waldo0926
 repo: uptime
 
@@ -8,6 +8,8 @@ sites:
     url: https://monashhub.secureview.tech
   - name: Monash Hub API
     url: https://monashhub.secureview.tech/api/health
+  - name: Monash Credit Atlas
+    url: https://credit.secureview.tech
   - name: SecureView
     url: https://secureview.tech
     slug: secureview
@@ -32,7 +34,7 @@ status-website:
   baseUrl: /uptime
   name: Waldo's projects
   introTitle: "Status of the sites I run"
-  introMessage: "Checked every 5 minutes from GitHub Actions. Each outage opens an issue in this repository."
+  introMessage: "Checked periodically via GitHub Actions. Each outage opens an issue in this repository."
   navbar:
     - title: Status
       href: /
