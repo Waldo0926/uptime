@@ -20,7 +20,7 @@ sites:
     url: https://wxbot.secureview.tech/health
     slug: mumguide-bot
   - name: Tool docs
-    url: https://docs.secureview.tech
+    url: https://docs.sxwen.com
   - name: Blog
     url: https://sxwen.com
 
