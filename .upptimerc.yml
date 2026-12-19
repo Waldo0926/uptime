@@ -22,7 +22,7 @@ sites:
   - name: Tool docs
     url: https://docs.secureview.tech
   - name: Blog
-    url: https://blog.secureview.tech
+    url: https://sxwen.com
 
 assignees:
   - Waldo0926
