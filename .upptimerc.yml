@@ -10,6 +10,9 @@ sites:
     url: https://monashhub.secureview.tech/api/health
   - name: Monash Credit Atlas
     url: https://credit.secureview.tech
+  - name: Monash Credit Atlas Catalogue
+    url: https://credit.secureview.tech/api/catalogue
+    slug: monash-credit-atlas-catalogue
   - name: SecureView
     url: https://secureview.tech
     slug: secureview
@@ -19,6 +22,12 @@ sites:
   - name: 马莫百科 WeChat bot
     url: https://wxbot.secureview.tech/health
     slug: mumguide-bot
+  - name: Ed Web
+    url: https://monashed.secureview.tech/app/
+    slug: ed-web
+  - name: Monash Abroad Tracker Demo
+    url: https://waldo0926.github.io/monash-abroad-tracker-demo/
+    slug: monash-abroad-tracker-demo
   - name: Tool docs
     url: https://docs.sxwen.com
   - name: Blog
